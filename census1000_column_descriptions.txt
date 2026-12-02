@@ -1,0 +1,161 @@
+###############################################################################
+#                                                                             #
+#       TOP 1,000 FREQUENTLY OCCURRING SURNAMES                               #
+#                     2010 U.S. CENSUS                                       #
+#                                                                             #
+###############################################################################
+
+
+===============================================================================
+  DATA SOURCE
+===============================================================================
+
+U.S. Census Bureau
+Frequently Occurring Surnames from the 2010 Census
+
+Source URL:
+https://www.census.gov/topics/population/genealogy/data/2010_surnames.html
+
+
+===============================================================================
+  ABOUT THIS DATASET
+===============================================================================
+
+This dataset contains the 1,000 most frequently occurring surnames in the
+United States, based on data from the 2010 U.S. Census.
+
+It includes surname rankings, population counts, proportions per 100,000
+people, cumulative proportions, and racial and ethnic distributions
+associated with each surname.
+
+The data represent aggregated statistics and do not identify any specific
+individuals.
+
+This dataset has been prepared for educational use with PowerShell. Field
+names and formatting may differ from the original Census Bureau dataset.
+
+
+===============================================================================
+  FILES
+===============================================================================
+
+  census1000.csv
+      Dataset containing the top 1,000 surnames (1,000 data rows, UTF-8 encoded).
+
+  census1000_column_descriptions.txt
+      Descriptions of the fields in the CSV file.
+
+
+===============================================================================
+  IMPORTANT NOTES
+===============================================================================
+
+1. SUPPRESSED VALUES
+
+   Some percentage values are suppressed by the U.S. Census Bureau for
+   confidentiality. These values are represented by the string "(S)" rather
+   than a numeric percentage. This occurs in a few rows of the pctblack and
+   pctaian fields.
+
+   Because "(S)" is a string, it cannot be used directly in numeric
+   calculations.
+
+2. PERCENTAGE VALUES
+
+   Percentage fields are stored as numeric values without the percent sign.
+   For example, 70.90 represents 70.90%, not 0.709.
+
+
+===============================================================================
+  FIELD DEFINITIONS
+===============================================================================
+
+-------------------------------------------------------------------------------
+FIELD: name
+-------------------------------------------------------------------------------
+Meaning: The surname (last name), in uppercase.
+Example: SMITH
+
+
+-------------------------------------------------------------------------------
+FIELD: rank
+-------------------------------------------------------------------------------
+Meaning: The popularity rank of the surname in the U.S. (1 = most common).
+Example: 1
+
+
+-------------------------------------------------------------------------------
+FIELD: count
+-------------------------------------------------------------------------------
+Meaning: Number of people in the U.S. who reported this surname in the
+         2010 Census.
+Example: 2,442,977
+
+
+-------------------------------------------------------------------------------
+FIELD: prop100k
+-------------------------------------------------------------------------------
+Meaning: Number of people per 100,000 in the U.S. population who have
+         this surname.
+Formula: (count / total 2010 Census population) x 100,000.
+Example: 828.19
+
+
+-------------------------------------------------------------------------------
+FIELD: cum_prop100k
+-------------------------------------------------------------------------------
+Meaning: Cumulative total per 100,000 people when adding all surnames up
+         to and including this rank. Shows how much of the population is
+         covered by the top N surnames.
+Example: 828.19
+
+
+-------------------------------------------------------------------------------
+FIELD: pctwhite
+-------------------------------------------------------------------------------
+Meaning: Percentage of people with this surname who identify as
+         Non-Hispanic White alone.
+Example: 70.90
+
+
+-------------------------------------------------------------------------------
+FIELD: pctblack
+-------------------------------------------------------------------------------
+Meaning: Percentage identifying as Non-Hispanic Black or African
+         American alone.
+Example: 23.11
+
+
+-------------------------------------------------------------------------------
+FIELD: pctapi
+-------------------------------------------------------------------------------
+Meaning: Percentage identifying as Non-Hispanic Asian and Native Hawaiian
+         and Other Pacific Islander alone.
+Example: 0.50
+
+
+-------------------------------------------------------------------------------
+FIELD: pctaian
+-------------------------------------------------------------------------------
+Meaning: Percentage identifying as Non-Hispanic American Indian and
+         Alaska Native alone.
+Example: 0.89
+
+
+-------------------------------------------------------------------------------
+FIELD: pct2prace
+-------------------------------------------------------------------------------
+Meaning: Percentage identifying as Non-Hispanic Two or More Races.
+Example: 2.19
+
+
+-------------------------------------------------------------------------------
+FIELD: pcthispanic
+-------------------------------------------------------------------------------
+Meaning: Percentage identifying as Hispanic or Latino origin (any race).
+Example: 2.40
+
+
+###############################################################################
+#                         END OF FILE                                        #
+###############################################################################
